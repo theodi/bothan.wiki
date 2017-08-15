@@ -9,7 +9,7 @@ This tutorial will demonstrate how the library can be used to consume a JSON fil
 
 ### Batch Upload: Single Value Metric
 
-If you have data in a JSON file structured like this:
+If you have data in a JSON file (named say, single-value-metric-data.json) structured like this:
 
 ```JSON
 [
